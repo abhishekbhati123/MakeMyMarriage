@@ -1,0 +1,17 @@
+#Dependencies
+node_modules/
+
+#Build files
+dist/
+.angular/
+
+#Environment secrets
+.env
+.env.*
+!.env.example
+
+#Testing
+coverage/
+
+#Logs
+*.log
